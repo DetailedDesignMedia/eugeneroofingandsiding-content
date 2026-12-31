@@ -1,0 +1,26 @@
+# Jesse Long, roofing and siding specialist
+
+> Free in-person roof and siding inspections in Eugene, Springfield and the Willamette Valley, Oregon, with roofing and siding specialist Jesse Long. Jesse is a project consultant with NW Roofing and Siding Pros (The Reclaimed Home LLC, Oregon CCB #210265), whose crews do the work. Jesse inspects the roof or siding, shows the homeowner photos of what he finds and leaves a written proposal.
+
+- Phone: 541-632-3387
+- Email: jlongnwrspros@hotmail.com
+- Company address: 732 Shelley St, Springfield, OR 97477
+- Company website: https://www.nwrspros.com/
+- Serving the Willamette Valley since 2016; 3,000+ roofs replaced and 175+ commercial roofs (company figures)
+- Materials: asphalt shingle, standing seam metal, PBR metal, tile, slate and Brava synthetic slate roofs; James Hardie fiber cement siding; TPO and PVC commercial membranes. Manufacturers include IKO, CertainTeed and GAF; NWRS is a GAF Certified Commercial Contractor.
+- Discounts for veterans, neighborhood group members, EEA members and realtors. Financing available on approval.
+- Service area: Eugene, Springfield, Albany, Coburg, Cottage Grove, Creswell, Dexter, Elmira, Florence, Harrisburg, Leaburg, Lowell, Pleasant Hill, Veneta and Walterville, Oregon.
+
+## Pages
+
+- [Home: roof and siding inspections in Eugene, OR](https://eugeneroofingandsiding.com/): services, how a free inspection works, warranty and financing, reviews, service area, FAQ and booking. [Markdown](https://eugeneroofingandsiding.com/index.md)
+- [Roof and siding visualizer](https://eugeneroofingandsiding.com/roof-visualizer/): try roof materials and siding colors on a 3D house. [Markdown](https://eugeneroofingandsiding.com/roof-visualizer.md)
+- [Privacy policy](https://eugeneroofingandsiding.com/privacy/): what the site collects and why. [Markdown](https://eugeneroofingandsiding.com/privacy.md)
+
+## Full text
+
+- [llms-full.txt](https://eugeneroofingandsiding.com/llms-full.txt): every page of this site in one file
+
+## Book
+
+- [Book a free inspection](https://eugeneroofingandsiding.com/#book) or call 541-632-3387.
