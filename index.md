@@ -4,7 +4,7 @@ Roofing and siding specialist Jesse Long comes out in person, shows you photos o
 
 Call 541-632-3387 or [book a free inspection](https://eugeneroofingandsiding.com/#book). Oregon CCB #210265.
 
-## Roofing and siding services
+## Roofing, siding, window and door services
 
 ### Free roof inspection
 
@@ -16,11 +16,15 @@ Damaged or missing shingles, failed flashing and leaks around skylights and chim
 
 ### Roof replacement
 
-Full tear-off and new roof, including flashing and ventilation, in asphalt shingle, metal, tile or slate from IKO, CertainTeed and GAF.
+Full tear-off and new roof, including flashing and ventilation, in asphalt or designer shingle, metal, Brava synthetic or low-slope TPO.
 
 ### Siding installation
 
-Rot, cracking, warping, woodpecker damage or just dated siding. Jesse can quote siding on its own or plan it with your roof.
+Rot, cracking, warping, woodpecker damage or just dated siding. Jesse can quote siding on its own or plan it with your roof. James Hardie lap, shake, and board and batten, plus T1-11.
+
+### Windows and exterior doors
+
+Drafts, fogged glass or a door that no longer seals. Jesse compares products that suit your home's style, performance needs and budget, from Milgard, Andersen, Windsor and other manufacturers.
 
 ### Storm damage
 
@@ -39,11 +43,22 @@ TPO and PVC membrane roofs, repairs and replacements for businesses. NWRS is a G
 
 ## Meet Jesse Long
 
-Roofing and siding specialist. Jesse is a project consultant with NW Roofing and Siding Pros in Springfield, whose crews do the installs.
+Project consultant, NW Roofing and Siding Pros.
 
-I help homeowners in Eugene, Springfield and around the valley figure out what their roof or siding actually needs, and what it doesn't. I'd rather tell you a repair will hold than sell you a roof you don't need yet.
+I help homeowners protect and improve their homes with professional exterior remodeling: roofing, siding, windows and exterior doors.
 
-When I come out, I'll show you the photos, explain your options and leave you with a written proposal. When I'm not on a roof, you'll usually find me fishing or spending time with my family.
+You get a personalized consultation, a detailed estimate, and guidance in choosing the right products for your home's style, performance and budget.
+
+I work with NW Roofing and Siding Pros in Springfield, and their crews do the installs.
+
+### Products I can quote
+
+- **Shingle roofing:** Asphalt and designer shingles from IKO, Owens Corning, CertainTeed, GAF and Malarkey
+- **Synthetic roofing:** Brava luxury shake, slate and tile
+- **Metal roofing:** Standing seam and stone-coated steel shake
+- **Low-slope roofing:** TPO roofing systems
+- **Siding:** T1-11 and James Hardie lap, shake, and board and batten
+- **Windows and exterior doors:** Milgard, Andersen, Windsor and other leading manufacturers
 
 ## Warranty, financing and discounts
 
@@ -87,7 +102,7 @@ Your insurer decides what your policy covers. Jesse inspects the damage, takes p
 
 ### What roofing materials do you install?
 
-Asphalt shingle, metal, tile and slate roofs for homes, and TPO and PVC membrane roofs for commercial buildings, using materials from manufacturers including IKO, CertainTeed and GAF.
+Asphalt and designer shingles from IKO, Owens Corning, CertainTeed, GAF and Malarkey, standing seam and stone-coated steel shake metal roofs, Brava synthetic shake, slate and tile, and TPO for low-slope roofs. Commercial buildings can also have PVC membrane.
 
 ### How long does a roof replacement take?
 
@@ -111,7 +126,11 @@ Yes. Work is performed by The Reclaimed Home LLC, doing business as NW Roofing a
 
 ### Do you replace siding too?
 
-Yes. Jesse inspects siding for rot, cracking, warping and pest damage and quotes residential siding installation, so roof and siding can be planned as one project.
+Yes. Jesse inspects siding for rot, cracking, warping and pest damage, and quotes T1-11 and James Hardie lap, shake and board-and-batten siding. Roof and siding can be planned as one project.
+
+### Do you replace windows and exterior doors?
+
+Yes. Jesse quotes windows and exterior doors from Milgard, Andersen, Windsor and other leading manufacturers. If you're replacing siding too, he can plan them together.
 
 ### What areas does Jesse serve?
 
